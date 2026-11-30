@@ -193,9 +193,9 @@ dependencies = [
 
 [[package]]
 name = "aws-sdk-ssm"
-version = "1.139.0"
+version = "1.140.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d91a0aa74c81cad54022df497aed39339c593a6f9537c542e5ea697ecba9856f"
+checksum = "b21055c95b64ad48792307e579637329ba1217bc392255118c9444b2b8846e47"
 dependencies = [
  "arc-swap",
  "aws-credential-types",
